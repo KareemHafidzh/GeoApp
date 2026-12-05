@@ -4,7 +4,7 @@ interface MapCoordinateBarProps {
   cursorLngLat: CursorLngLat;
 }
 
-// Kotak lintang/bujur posisi kursor di pojok kanan bawah (disembunyikan di layar sentuh).
+// Kotak lintang/bujur posisi kursor di pojok kanan bawah (disembunyikan di layar < 640 px, yaitu ponsel).
 export default function MapCoordinateBar({ cursorLngLat }: MapCoordinateBarProps) {
   return (
     <div className="absolute bottom-12 right-[56px] z-40 bg-white/95 backdrop-blur-md rounded-xl p-3 shadow-lg border border-slate-200 hidden sm:flex gap-4">
