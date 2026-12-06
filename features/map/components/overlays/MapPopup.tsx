@@ -29,12 +29,12 @@ export default function MapPopup({ popupInfo, onClose }: MapPopupProps) {
             {popupInfo.riskLabel}
           </div>
 
-          {/* "Kenapa warnanya ini?": nilai input model untuk kecamatan ini, memakai <details> bawaan tanpa state. */}
+          {/* "Faktor risiko wilayah ini": nilai input model untuk kecamatan ini, memakai <details> bawaan tanpa state. */}
           {popupInfo.factors.length > 0 && (
             <details className="group rounded-lg border border-blue-200 bg-blue-50/60 text-[11px] text-slate-600 leading-snug">
               {/* Biru agar terlihat bisa diklik; saat terbuka berubah penuh biru dengan panah putih untuk menutup. */}
               <summary className="cursor-pointer select-none px-2.5 py-2 font-bold flex items-center justify-between gap-2 list-none [&::-webkit-details-marker]:hidden rounded-lg text-blue-700 hover:bg-blue-100 transition-colors group-open:bg-blue-600 group-open:text-white group-open:hover:bg-blue-700 group-open:rounded-b-none">
-                <span>Kenapa {popupInfo.riskLabel}?</span>
+                <span>Faktor risiko wilayah ini</span>
                 <span className="flex items-center gap-1.5 shrink-0">
                   <span className="hidden group-open:inline text-[10px] font-semibold">Tutup</span>
                   <span className="flex items-center justify-center w-5 h-5 rounded-full bg-blue-600 text-white group-open:bg-white group-open:text-blue-600 transition-colors">
