@@ -593,7 +593,8 @@
       "type": "Feature",
       "properties": {
         "nama_rs": "RS Mustika Medika Bekasi",
-        "kecamatan": "Mustika Jaya"
+        "kecamatan": "Mustika Jaya",
+        "catatan": "Nama lain: RS Nusantara (Mustika Medika bertransformasi menjadi RS Nusantara, per situs rsnusantara.com dan Google Maps)"
       },
       "geometry": {
         "type": "Point",
