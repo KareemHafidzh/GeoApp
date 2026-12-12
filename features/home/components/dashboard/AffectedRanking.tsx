@@ -2,7 +2,7 @@ import { KECAMATAN } from '@/features/home/data/stats';
 import { card, RISK_HEX } from './ui';
 
 // KECAMATAN sudah terurut dari kelurahan terdampak terbanyak.
-const TOP = KECAMATAN.slice(0, 6);
+const TOP = KECAMATAN.slice(0, 6); //slice disini only to get top 6
 const MAX = TOP[0].affected;
 
 // Enam kecamatan dengan kelurahan terdampak terbanyak, batang diwarnai sesuai kelas risiko.

@@ -17,7 +17,7 @@ export default function Footer() {
         </div>
 
         <div className="text-slate-400 text-[11px] tracking-wide font-mono">
-          &copy; {year} Kareem Abdul Hafidzh. Hak cipta dilindungi.
+          &copy; {year} Kareem Abdul Hafidzh.
         </div>
 
       </div>

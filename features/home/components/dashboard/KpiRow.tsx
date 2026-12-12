@@ -21,8 +21,8 @@ function YearBars({ values, color }: { values: { year: string; value: number }[]
 
 const TILES: { label: string; value: string; unit?: string; extra: ReactNode }[] = [
   { label: 'Total penduduk', value: `${(TOTALS.population / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 2 })} jt`, extra: `${TOTALS.areaKm2.toLocaleString('id-ID')} km² wilayah` },
-  { label: 'Fasilitas kesehatan', value: fmt(TOTALS.healthFacilities), extra: 'RS + puskesmas · BPS' },
-  { label: 'Sekolah', value: fmt(TOTALS.schools), extra: 'SMP + SMA/K · BPS' },
+  { label: 'Fasilitas kesehatan', value: fmt(TOTALS.healthFacilities), extra: 'RS + puskesmas' },
+  { label: 'Sekolah', value: fmt(TOTALS.schools), extra: 'SMP + SMA/K' },
   {
     label: 'Kepadatan rata-rata', value: fmt(avgDensity), unit: '/km²',
     extra: (

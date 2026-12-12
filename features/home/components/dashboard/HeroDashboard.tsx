@@ -22,7 +22,7 @@ export default memo(function HeroDashboard() {
 
         <KpiRow />
 
-        <p className="md:col-span-2 lg:col-span-12 text-[11px] text-slate-400 text-center font-mono">Data: BPS Kota Bekasi (Kota Bekasi Dalam Angka 2026) · inaRISK BNPB · kelurahan terdampak = jumlah 2021 + 2024 + 2025 · diperbarui {DATA_UPDATED}</p>
+        <p className="md:col-span-2 lg:col-span-12 text-[11px] text-slate-400 text-center font-mono">Data: BPS Kota Bekasi (Kota Bekasi Dalam Angka 2026) · inaRISK BNPB · diperbarui {DATA_UPDATED}</p>
       </div>
     </section>
   );
